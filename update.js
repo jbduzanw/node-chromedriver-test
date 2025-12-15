@@ -10,6 +10,7 @@ async function getLatest() {
   const requestOptions = { url: 'https://chromedriver.storage.googleapis.com/LATEST_RELEASE', method: "GET" };
   try {
     const response = await axios(requestOptions);
+    console.log('test')
     return response.data.trim();
   } catch (err) {
     console.log(err)
